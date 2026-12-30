@@ -31,7 +31,7 @@ export function Sidebar({ activePage, onNavigate, open, onClose }: Props) {
 	const [collapsed, setCollapsed] = useState(false);
 	return <>
 		{open && <button aria-label="Close navigation" onClick={onClose} className="fixed inset-0 z-30 bg-foreground/30 lg:hidden" />}
-		<aside className={`fixed inset-y-0 left-0 z-40 flex flex-col border-r border-sidebar-border bg-sidebar text-sidebar-foreground transition-all duration-200 lg:translate-x-0 ${open ? "translate-x-0" : "-translate-x-full"} ${collapsed ? "w-[76px]" : "w-[252px]"}`}>
+		<aside className={`sidebar-panel fixed inset-y-0 left-0 z-40 flex flex-col border-r border-sidebar-border bg-sidebar text-sidebar-foreground transition-all duration-200 lg:translate-x-0 ${open ? "translate-x-0" : "-translate-x-full"} ${collapsed ? "w-[76px]" : "w-[252px]"}`}>
 			<div className={`flex h-[76px] items-center border-b border-sidebar-border ${collapsed ? "justify-center" : "justify-between px-4"}`}>
 				<button className="flex items-center gap-2.5 text-left" onClick={() => onNavigate("Overview")} aria-label="PRIORIS home">
 					<Image src="/prioris-logo.svg" alt="PRIORIS by Cortex" width={collapsed ? 38 : 44} height={collapsed ? 38 : 44} className="h-10 w-auto object-contain" priority />

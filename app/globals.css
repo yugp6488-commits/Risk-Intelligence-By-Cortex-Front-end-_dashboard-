@@ -130,3 +130,8 @@ button { cursor: pointer; }
 .text-indigo-600, .text-violet-600, .text-purple-600 { color: var(--accent-foreground); }
 .bg-emerald-50 { background-color: var(--muted); }
 .bg-amber-50, .bg-orange-50, .bg-red-50 { background-color: var(--secondary); }
+
+@media (min-width: 1024px) {
+  .sidebar-panel { transform: translateX(0) !important; }
+  .dashboard-shell { margin-left: 252px; }
+}
