@@ -132,6 +132,34 @@ button { cursor: pointer; }
 .bg-amber-50, .bg-orange-50, .bg-red-50 { background-color: var(--secondary); }
 
 @media (min-width: 1024px) {
-  .sidebar-panel { transform: translateX(0) !important; }
-  .dashboard-shell { margin-left: 252px; }
+  .sidebar-rail { width: 220px !important; transform: translateX(0) !important; }
+  .dashboard-shell { margin-left: 220px !important; }
+}
+
+.compass-nav-mask {
+  mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+}
+
+.compass-nav-item {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: center;
+  transform-origin: center;
+}
+.compass-nav-item:focus-visible { border-radius: 999px; outline: 1px solid var(--ring); outline-offset: 4px; }
+
+.nav-compass {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+.nav-compass::-webkit-scrollbar { width: 4px; }
+.nav-compass::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+.nav-flyout {
+  width: max-content;
+  min-width: 150px;
+  max-width: 240px;
+  box-shadow: var(--shadow-offset-x) var(--shadow-offset-y) 12px var(--shadow-spread)
+    color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
 }

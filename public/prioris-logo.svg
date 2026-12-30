@@ -1,16 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" role="img" aria-labelledby="title">
-  <title id="title">PRIORIS by Cortex</title>
-  <g fill="none" stroke="#111111" stroke-width="18">
-    <path d="M45 355V160h185"/><path d="M45 355v95"/><path d="M45 450v88"/><path d="M45 538h185"/><path d="M230 538v-88"/><path d="M230 450h185"/><path d="M415 450l62-85"/><path d="M477 365v-95"/><path d="M477 270l-62-62"/><path d="M415 208h62"/><path d="M477 208V145"/><path d="M477 145l-62-62"/><path d="M415 83H230"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 540" role="img" aria-labelledby="title">
+  <title id="title">PRIORIS emblem</title>
+  <g fill="none" stroke="#111111" stroke-width="18" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M48 350V118h220"/>
+    <path d="M48 350v112"/>
+    <path d="M48 462h158"/>
+    <path d="M206 462v-92"/>
+    <path d="M206 370h182"/>
+    <path d="M388 370l58-74"/>
+    <path d="M446 296v-92"/>
+    <path d="M446 204l-58-58"/>
+    <path d="M388 146h58"/>
+    <path d="M446 146V82"/>
+    <path d="M446 82l-58-58"/>
+    <path d="M388 24H268"/>
   </g>
-  <g fill="#1A1A1A">
-    <circle cx="45" cy="160" r="21"/><circle cx="230" cy="83" r="21"/><circle cx="477" cy="145" r="21"/><circle cx="415" cy="208" r="21"/><circle cx="477" cy="270" r="21"/><circle cx="415" cy="365" r="21"/><circle cx="230" cy="450" r="21"/><circle cx="415" cy="450" r="21"/><circle cx="230" cy="538" r="21"/><circle cx="45" cy="538" r="21"/><circle cx="45" cy="450" r="21"/><circle cx="45" cy="355" r="21"/><circle cx="45" cy="160" r="21"/>
+  <g fill="#111111">
+    <circle cx="48" cy="118" r="20"/><circle cx="268" cy="24" r="20"/><circle cx="446" cy="82" r="20"/><circle cx="388" cy="146" r="20"/><circle cx="446" cy="204" r="20"/><circle cx="388" cy="370" r="20"/><circle cx="206" cy="370" r="20"/><circle cx="206" cy="462" r="20"/><circle cx="48" cy="462" r="20"/>
   </g>
-  <g fill="#9BC423">
-    <circle cx="230" cy="83" r="21"/><circle cx="477" cy="145" r="21"/><circle cx="477" cy="270" r="21"/><circle cx="415" cy="365" r="21"/><circle cx="230" cy="450" r="21"/><circle cx="45" cy="538" r="21"/><circle cx="45" cy="355" r="21"/>
+  <g fill="#8FBD24">
+    <circle cx="268" cy="24" r="20"/><circle cx="446" cy="82" r="20"/><circle cx="446" cy="204" r="20"/><circle cx="388" cy="370" r="20"/><circle cx="206" cy="370" r="20"/><circle cx="48" cy="462" r="20"/><circle cx="48" cy="350" r="20"/>
   </g>
-  <g fill="#8EBA1F">
-    <path d="M300 125l105-47v43l-105 48z"/><path d="M260 202l145-70v42l-145 70z"/><path d="M300 260l105-51v44l-105 51z"/><path d="M260 307l145-70v42l-145 70z"/>
+  <g fill="#8FBD24">
+    <path d="M284 116l120-58v42l-120 58z"/><path d="M244 194l160-78v42l-160 78z"/><path d="M284 252l120-58v42l-120 58z"/><path d="M244 308l160-78v42l-160 78z"/>
   </g>
-  <text x="280" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="10" fill="#111111">PRIORIS</text>
 </svg>

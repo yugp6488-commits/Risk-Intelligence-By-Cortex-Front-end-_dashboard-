@@ -53,7 +53,7 @@ export function Dashboard({ activePage, onMenuClick }: Props) {
     notify(`${finding.id} status updated in this demo`);
   };
 
-  return <main className="dashboard-shell min-h-screen min-w-0 bg-background lg:ml-[252px]">
+  return <main className="dashboard-shell min-h-screen min-w-0 bg-background">
     <header className="sticky top-0 z-20 flex h-[68px] items-center justify-between border-b border-border bg-card/95 px-4 backdrop-blur md:px-7">
       <div className="flex items-center gap-3"><MobileMenuButton onClick={onMenuClick}/><div className="hidden text-[11px] text-slate-400 sm:block">Workspace <span className="mx-1.5">/</span><span className="font-medium text-slate-600">{activePage}</span></div><div className="sm:hidden text-[12px] font-semibold text-slate-700">{activePage}</div></div>
       <div className="flex items-center gap-2 sm:gap-3">
