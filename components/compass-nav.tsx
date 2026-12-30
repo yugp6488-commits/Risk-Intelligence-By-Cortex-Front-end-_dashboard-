@@ -68,7 +68,7 @@ export function CompassNav({ items, activeId, onChange, className = "" }: Compas
         const distance = index - activeIndex;
         const absoluteDistance = Math.abs(distance);
         const y = distance * 58;
-        const x = Math.pow(distance, 2) * 9 * Math.sign(distance || 1);
+        const x = absoluteDistance === 0 ? 0 : -Math.pow(absoluteDistance, 1.25) * 12;
         const scale = absoluteDistance === 0 ? 1 : Math.max(0.72, 1 - absoluteDistance * 0.09);
         const opacity = absoluteDistance === 0 ? 1 : absoluteDistance === 1 ? 0.5 : absoluteDistance === 2 ? 0.24 : 0;
         const rotateX = distance * -5;

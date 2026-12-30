@@ -1,26 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 540" role="img" aria-labelledby="title">
-  <title id="title">PRIORIS emblem</title>
-  <g fill="none" stroke="#111111" stroke-width="18" stroke-linecap="square" stroke-linejoin="round">
-    <path d="M48 350V118h220"/>
-    <path d="M48 350v112"/>
-    <path d="M48 462h158"/>
-    <path d="M206 462v-92"/>
-    <path d="M206 370h182"/>
-    <path d="M388 370l58-74"/>
-    <path d="M446 296v-92"/>
-    <path d="M446 204l-58-58"/>
-    <path d="M388 146h58"/>
-    <path d="M446 146V82"/>
-    <path d="M446 82l-58-58"/>
-    <path d="M388 24H268"/>
-  </g>
-  <g fill="#111111">
-    <circle cx="48" cy="118" r="20"/><circle cx="268" cy="24" r="20"/><circle cx="446" cy="82" r="20"/><circle cx="388" cy="146" r="20"/><circle cx="446" cy="204" r="20"/><circle cx="388" cy="370" r="20"/><circle cx="206" cy="370" r="20"/><circle cx="206" cy="462" r="20"/><circle cx="48" cy="462" r="20"/>
-  </g>
-  <g fill="#8FBD24">
-    <circle cx="268" cy="24" r="20"/><circle cx="446" cy="82" r="20"/><circle cx="446" cy="204" r="20"/><circle cx="388" cy="370" r="20"/><circle cx="206" cy="370" r="20"/><circle cx="48" cy="462" r="20"/><circle cx="48" cy="350" r="20"/>
-  </g>
-  <g fill="#8FBD24">
-    <path d="M284 116l120-58v42l-120 58z"/><path d="M244 194l160-78v42l-160 78z"/><path d="M284 252l120-58v42l-120 58z"/><path d="M244 308l160-78v42l-160 78z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PRIORIS signature mark">
+  <g>
+    <path d="M18 15h28l-7 7H11z" fill="#111111"/>
+    <path d="M26 27h24l-7 7H19z" fill="#8FBD24"/>
+    <path d="M18 39h28l-7 7H11z" fill="#111111"/>
   </g>
 </svg>

@@ -163,3 +163,10 @@ button { cursor: pointer; }
   box-shadow: var(--shadow-offset-x) var(--shadow-offset-y) 12px var(--shadow-spread)
     color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
 }
+.grid-background {
+  background-color: oklch(0.99 0.015 145);
+  background-image:
+    linear-gradient(rgba(143, 189, 36, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143, 189, 36, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
